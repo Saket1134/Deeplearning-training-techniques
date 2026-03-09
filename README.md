@@ -31,21 +31,7 @@ The model training stops when the validation loss stops improving after a certai
 
 ---
 
-### 3. Normalization
-Normalization is the process of scaling input data to a standard range so that neural networks train faster and more efficiently.
-
-Common types include:
-- Min-Max Normalization
-- Z-score Normalization
-
-**Advantages:**
-- Faster convergence
-- Stable training
-- Better model performance
-
----
-
-### 4. Regularization
+### 3. Regularization
 Regularization techniques are used to reduce **overfitting** by adding constraints to the model.
 
 Common methods:
@@ -59,7 +45,7 @@ Common methods:
 
 ---
 
-### 5. Batch Normalization
+### 4. Batch Normalization
 **Batch Normalization** is used to normalize the inputs of each layer during training.
 
 It improves training speed and stability by reducing internal covariate shift.
@@ -68,6 +54,17 @@ It improves training speed and stability by reducing internal covariate shift.
 - Faster training
 - Higher learning rates
 - Improved model accuracy
+
+---
+## 5. Dropout
+**Dropout** is a regularization technique where randomly selected neurons are ignored (dropped) during training.
+
+This prevents neurons from relying too much on each other.
+
+**Benefits**
+- Reduces overfitting
+- Improves generalization
+- Makes the model more robust
 
 ---
 
